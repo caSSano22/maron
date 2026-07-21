@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <!-- Rebranded Maron Gradient -->
+    <linearGradient id="maronGrad" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#7c5cff" />   <!-- Oracle Violet -->
+      <stop offset="100%" stop-color="#c6ff3d" />  <!-- Signal Green -->
+    </linearGradient>
+  </defs>
+  <!-- Outer ring -->
+  <circle cx="50" cy="50" r="36" stroke="url(#maronGrad)" stroke-width="8" stroke-linecap="round" />
+  <!-- Geometric 'M' inside -->
+  <path d="M 30 64 L 40 38 L 50 50 L 60 38 L 70 64" stroke="url(#maronGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
